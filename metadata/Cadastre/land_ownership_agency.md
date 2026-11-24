@@ -4,7 +4,7 @@ Utah Land Ownership Agency
 
 ## ID
 
-? AGOL_ID
+8be831968b464107a22bd877d8cac112
 
 ## Brief Summary
 
@@ -12,13 +12,13 @@ Land ownership area polygons categorized as federal, state, private, or tribal l
 
 ## Summary
 
-Maintained by a joint effort between the School and Institutional Trust Lands Administration [(SITLA)](https://trustlands.utah.gov/), the Bureau of Land Management [(BLM)](https://gbp-blm-egis.hub.arcgis.com/pages/utah), and UGRC, this dataset attempts to represent current land ownership in the state of Utah. At the top level, it categorizes land as federal, state, private, or tribal land. For federal, state, or tribal land, it further specifies the organization or agency that claims stewardship over that area. However, in the case of private land, it does not identify the specific landowner.
+Maintenance of this data layer is performed by a cooperative federal and state effort between the Bureau of Land Management [(BLM)](https://gbp-blm-egis.hub.arcgis.com/pages/utah) and the State of Utah School and Institutional Trust Lands Administration [(SITLA)](https://trustlands.utah.gov/). Both Trust Lands Administration and the BLM update this dataset regularly. Revisions of the dataset are made available weekly.
 
 ## Description
 
 ### What is the dataset?
 
-This dataset depicts land ownership status and areas of responsibility for surface lands in the State of Utah. Land ownership is represented as polygons and is maintained at a scale of 1:24,000.
+This data depicts the official State of Utah School and Institutional Trust Lands Administration surface land ownership data. This dataset depicts the 1:24,000 scale land ownership status and areas of responsibility for the state of Utah. Revisions are posted weekly. Maintenance of this data layer is performed by a cooperative federal and state effort. The Trust Lands Administration revises this data regularly to reflect changes in State Trust Lands as needed. The BLM revises this data regularly to reflect changes in Federal Lands. Other information is edited and updated as needed but not on a regular basis.
 
 We recommend using standard colors when displaying this feature class. A layer file containing the standard color symbology is available for [download](https://sitla.maps.arcgis.com/home/item.html?id=30a09ecd4d304a1880f6f0b2fe47c59c) directly from SITLA.
 
@@ -79,7 +79,7 @@ Boundaries
 
 ## Data Page Link
 
-[https://gis.utah.gov/products/sgid/cadastre/land-ownership/]
+[https://gis.utah.gov/products/sgid/cadastre/land-ownership-agency/]
 
 ## Update
 
