@@ -28,7 +28,7 @@ Land ownership data are used by many government and private entities to demarcat
 
 ### What does the dataset represent?
 
-Areas of differing land ownership are delineated as polygons. Features in this dataset include attributes such as official land use designation, the administrator of the parcel, and the area of the parcel in square meters. For a full explanation of the field names and descriptions, please see the [schema summary](https://docs.google.com/document/d/1CW9Y8MgxBEo53Hzs7ZdKeAfFeG_6cGwN4WOzAIBDreU/edit?usp=sharing) document.
+Areas of differing land ownership are delineated as polygons. Features in this dataset include attributes such as official land use designation, the administrator of the parcel, and the area of the parcel in square meters. For a full explanation of the field names and descriptions, please see the [Land Ownership Agency Schema Storymap](https://storymaps.arcgis.com/stories/0b8efe1e5e464e578c8a1087822447c4).
 
 ### How was the dataset created?
 
