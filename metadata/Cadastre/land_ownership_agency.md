@@ -46,7 +46,7 @@ While SITLA seeks to verify data for accuracy and content, discrepancies may exi
 
 ### Data Source
 
-- STILA
+- SITLA
 - BLM
 - Local Government Partners
 
